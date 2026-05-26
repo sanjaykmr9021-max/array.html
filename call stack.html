@@ -1,0 +1,20 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript Call stack</h1>
+    <h2 id="yo"></h2>
+    <script>
+         function add(a,b){
+            return a+b
+         }
+         function average(a,b){
+           return add(a,b)/2
+         }
+         document.getElementById("yo").innerHTML = average(67,97)
+    </script>
+</body>
+</html>

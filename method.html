@@ -1,0 +1,21 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascripts array methods</h1>
+    <h3>join and pop</h3>
+    <h3 id="gernade"></h3>
+    <h3 id="machinegun"></h3>
+    <h3 id="sniper"></h3>
+    <script> 
+        var fruits = ["banana","orange","apple","pear","guava"]
+        document.getElementById("gernade").innerHTML = fruits.join("*")
+        document.getElementById("machinegun").innerHTML = fruits
+        fruits.pop()
+        document.getElementById("sniper").innerHTML = fruits
+    </script>
+</body>
+</html>
